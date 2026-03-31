@@ -215,7 +215,7 @@ Be explicit in your prompt: *"Using mockflow-wireframepro, create a wireframe fo
 
 ### Tool call fails with backend error
 
-Ensure you have a valid login and internet connection. The server needs to reach `app.mockflow.com`. If your token expired, run `mockflow-wireframepro-mcp login` again.
+Ensure you have a valid login and internet connection. The server needs to reach `mockflow.com`. If your token expired, run `mockflow-wireframepro-mcp login` again.
 
 ## Example Prompts
 
